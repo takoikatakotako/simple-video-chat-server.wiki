@@ -17,7 +17,7 @@ USE `mydb` ;
 -- Table `mydb`.`room`
 -- -----------------------------------------------------
 CREATE TABLE IF NOT EXISTS `mydb`.`room` (
-  `room_id` INT NOT NULL,
+  `room_id` INT NOT NULL AUTO_INCREMENT,
   `room_name` VARCHAR(45) NULL,
   `created_at` DATE NULL,
   `offer_sdp` TEXT(65535) NULL,
